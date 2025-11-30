@@ -1,0 +1,22 @@
+{
+  "name": "app-game-platform-backend",
+  "build": {
+    "builder": "NIXPACKS",
+    "buildCommand": "npm install"
+  },
+  "start": "npm start",
+  "env": {
+    "NODE_ENV": {
+      "value": "production"
+    },
+    "PORT": {
+      "value": "10000"
+    },
+    "JWT_SECRET": {
+      "value": "your-production-jwt-secret-change-this"
+    },
+    "FRONTEND_URL": {
+      "value": "https://your-frontend-app.onrender.com"
+    }
+  }
+}
